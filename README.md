@@ -1,35 +1,48 @@
-# Classification-Brain-Tumor-Image-Classification-
-classification of x-ray images
-# Klasifikasi Tumor Otak Menggunakan Convolutional Neural Network (CNN) 🧠🔬
+# Brain Tumor MRI Classification with CNN
 
-Proyek ini bertujuan untuk mendeteksi dan mengklasifikasikan jenis tumor otak dari citra MRI menggunakan pendekatan *Deep Learning* dengan arsitektur **Convolutional Neural Network (CNN)**.
+Proyek deep learning untuk mengklasifikasikan citra MRI otak menggunakan Convolutional Neural Network (CNN).
 
-## 📌 Deskripsi Proyek
-Deteksi dini tumor otak sangat krusial dalam dunia medis. Proyek ini mengimplementasikan model saraf tiruan untuk membedakan kategori tumor otak dari dataset gambar MRI secara otomatis.
+## Pipeline
 
-### Tahapan Utama:
-* **Dataset Loading**: Mengimpor dataset citra MRI tumor otak.
-* **Image Preprocessing**: Melakukan normalisasi, *resizing* gambar ke ukuran (150, 150), dan augmentasi data untuk meningkatkan performa model.
-* **Arsitektur Model**: Membangun model CNN menggunakan library Keras/TensorFlow.
-* **Training**: Proses pelatihan model dengan pembagian data *training* dan *validation*.
-* **Evaluasi**: Mengukur tingkat akurasi dan *loss* melalui visualisasi grafik.
+1. Memuat dataset citra MRI.
+2. Melakukan resize, normalisasi, dan augmentasi.
+3. Membagi data menjadi train dan validation.
+4. Melatih model CNN.
+5. Mengevaluasi loss, akurasi, dan prediksi per kelas.
 
-## 🛠️ Teknologi & Library
-* **Bahasa**: Python
-* **Deep Learning Framework**: `TensorFlow` & `Keras`
-* **Data Manipulation**: `NumPy`, `Pandas`
-* **Visualization**: `Matplotlib`
-* **Image Processing**: `OpenCV` (cv2)
+## Teknologi
 
-## 📊 Detail Model CNN
-Model ini disusun dengan beberapa lapisan utama meliputi:
-1. **Conv2D**: Untuk ekstraksi fitur gambar.
-2. **MaxPooling2D**: Untuk reduksi dimensi spasial.
-3. **Flatten**: Mengubah matriks menjadi vektor linear.
-4. **Dense Layer (Fully Connected)**: Untuk klasifikasi akhir dengan fungsi aktivasi *Softmax* atau *Sigmoid*.
+- Python
+- TensorFlow dan Keras
+- NumPy dan Pandas
+- OpenCV
+- Matplotlib
 
-## 📂 Cara Penggunaan
-1. Pastikan dataset tumor otak sudah tersedia di direktori yang sesuai.
-2. Jalankan dependensi:
-   ```bash
-   pip install tensorflow numpy matplotlib opencv-python
+## Isi Repositori
+
+- `Tumor_Otak (1).ipynb` — notebook preprocessing, training, dan evaluasi.
+- `brain_tumor_dataset-20241228T093027Z-001.zip` — arsip dataset yang digunakan dalam eksperimen.
+
+## Instalasi
+
+```bash
+pip install tensorflow numpy pandas matplotlib opencv-python jupyter
+```
+
+## Menjalankan
+
+```bash
+git clone https://github.com/Rhefanza/Classification-Brain-Tumor-Image-Classification-.git
+cd Classification-Brain-Tumor-Image-Classification-
+jupyter notebook "Tumor_Otak (1).ipynb"
+```
+
+Sesuaikan path dataset pada notebook sebelum menjalankan seluruh sel.
+
+## Evaluasi yang Disarankan
+
+Selain akurasi, periksa confusion matrix, precision, recall, dan F1-score setiap kelas. Pastikan pemisahan data mencegah citra dari pasien yang sama masuk ke train dan validation.
+
+## Disclaimer
+
+Proyek ini dibuat untuk pembelajaran dan eksperimen. Model bukan alat diagnosis medis dan tidak boleh menggantikan penilaian tenaga kesehatan.
